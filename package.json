@@ -1,0 +1,15 @@
+{
+  "name": "wisp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "*"
+  },
+  "scripts": {
+    "start": "node main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
